@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+}
+
+.hero-section{
+    background-color: rgb(75, 104, 75);
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+}
+
+.card{
+    max-width: 400px;
+    object-fit: cover;
+
+}
